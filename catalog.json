@@ -195,6 +195,246 @@
       "download_url": "https://github.com/xjtxa/Comfion-Plugins/releases/download/qq-onebot-0.1.1/Comfion-QQ-0.1.1.zip",
       "sha256": "63ab1eb6d29d438db8ac5da7e31187987b92ae1bb14b899a806bfef40b6efdb6",
       "size": 1739
+    },
+    {
+      "id": "bilibili_video",
+      "name": "B 站视频",
+      "description": "角色可以看你在桌面或 QQ 聊天里分享的 B 站视频，根据视频分镜概括内容或回答问题。",
+      "version": "1.1.0",
+      "api_version": 1,
+      "capability": "video_understanding",
+      "dependencies": [],
+      "compatibility": {
+        "min_host_version": "0.3.14",
+        "platforms": [
+          "windows"
+        ],
+        "architectures": [
+          "x64"
+        ]
+      },
+      "package_format": "comfion-component-v1",
+      "sha256": "9dfd7553216d30528fab2616d841f3e5772559f24b618169b10c58d2417025d2",
+      "size": 7216,
+      "download_url": "https://github.com/xjtxa/Comfion-Plugins/releases/download/comfion-components-0.3.14/Comfion-bilibili_video-1.1.0.zip"
+    },
+    {
+      "id": "billiards3d",
+      "name": "轻量 3D 台球",
+      "description": "在独立 WebView 中游玩本地八球人机对战；保留真实旋转、滚动、库边与落袋物理。",
+      "version": "1.6.0",
+      "api_version": 1,
+      "capability": "billiards3d",
+      "dependencies": [
+        "webview2",
+        "webgl"
+      ],
+      "compatibility": {
+        "min_host_version": "0.3.14",
+        "platforms": [
+          "windows"
+        ],
+        "architectures": [
+          "x64"
+        ]
+      },
+      "package_format": "comfion-component-v1",
+      "sha256": "30577be7b999942eebd0b0373e3147e0f3560bef2a38aeaba17cdca564b98e54",
+      "size": 35115020,
+      "download_url": "https://github.com/xjtxa/Comfion-Plugins/releases/download/comfion-components-0.3.14/Comfion-billiards3d-1.6.0.zip"
+    },
+    {
+      "id": "claude_dialogue_patch",
+      "name": "Claude 对话修补（试验）",
+      "description": "按历史轮次补充简短的真实工具执行记录，清理错误资料旁白，并分开本轮程序资料与用户发言。按角色开启，不修改聊天原文或人设。",
+      "version": "0.4.0",
+      "api_version": 1,
+      "capability": "dialogue_context",
+      "dependencies": [],
+      "compatibility": {
+        "min_host_version": "0.3.14",
+        "platforms": [
+          "windows"
+        ],
+        "architectures": [
+          "x64"
+        ]
+      },
+      "package_format": "comfion-component-v1",
+      "sha256": "3c83872e10e6ecd76c0acdda5c21c160eb15fbfdfb08231ddd7fcf1c295b1854",
+      "size": 2687,
+      "download_url": "https://github.com/xjtxa/Comfion-Plugins/releases/download/comfion-components-0.3.14/Comfion-claude_dialogue_patch-0.4.0.zip"
+    },
+    {
+      "id": "comfyui_imagegen",
+      "name": "Anima 本地绘图",
+      "description": "由角色按需调用本机 ComfyUI 生成图片；支持自然语言绘图和本对话参考图，图片保存在角色工作区。",
+      "version": "1.1.0",
+      "api_version": 1,
+      "capability": "image_generation",
+      "dependencies": [
+        "local-comfyui",
+        "anima-aesthetic",
+        "anima-role-ref-kv"
+      ],
+      "compatibility": {
+        "min_host_version": "0.3.14",
+        "platforms": [
+          "windows"
+        ],
+        "architectures": [
+          "x64"
+        ]
+      },
+      "package_format": "comfion-component-v1",
+      "sha256": "20fe442cb4a474b7d60856ecdba875c8a3b2b5ef8f593600b2ad53ea5543e4fe",
+      "size": 12782,
+      "download_url": "https://github.com/xjtxa/Comfion-Plugins/releases/download/comfion-components-0.3.14/Comfion-comfyui_imagegen-1.1.0.zip"
+    },
+    {
+      "id": "doubao_tts",
+      "name": "豆包文字转语音",
+      "description": "使用豆包 TTS 2.0 为角色回复生成语音。",
+      "version": "1.1.0",
+      "api_version": 1,
+      "capability": "tts",
+      "dependencies": [
+        "network"
+      ],
+      "compatibility": {
+        "min_host_version": "0.3.14",
+        "platforms": [
+          "windows"
+        ],
+        "architectures": [
+          "x64"
+        ]
+      },
+      "package_format": "comfion-component-v1",
+      "sha256": "e12a332272620b6562a414a4f491f4bcd096cff147f9b0e9a8b7dd803b3baa4d",
+      "size": 10155,
+      "download_url": "https://github.com/xjtxa/Comfion-Plugins/releases/download/comfion-components-0.3.14/Comfion-doubao_tts-1.1.0.zip"
+    },
+    {
+      "id": "meme_glossary",
+      "name": "网络梗词典",
+      "description": "明确问梗、随口使用高辨识度梗或同一条消息出现特征鲜明的梗组合时，向角色提供对应的简短释义。词库离线查询，按角色开启。",
+      "version": "1.1.0",
+      "api_version": 1,
+      "capability": "dialogue_context",
+      "dependencies": [],
+      "compatibility": {
+        "min_host_version": "0.3.14",
+        "platforms": [
+          "windows"
+        ],
+        "architectures": [
+          "x64"
+        ]
+      },
+      "package_format": "comfion-component-v1",
+      "sha256": "0ffafc85d06f6843758c1b68c512046b816edfa57ba8756b26c9e558070a9071",
+      "size": 975937,
+      "download_url": "https://github.com/xjtxa/Comfion-Plugins/releases/download/comfion-components-0.3.14/Comfion-meme_glossary-1.1.0.zip"
+    },
+    {
+      "id": "netease_cloudmusic",
+      "name": "网易云音乐播放器",
+      "description": "独立连接网易云账号并播放单曲、专辑、歌单大类、每日推荐、我喜欢和心动模式；辅助模型只决定操作类型与搜索词。",
+      "version": "1.1.0",
+      "api_version": 1,
+      "capability": "music_control",
+      "dependencies": [
+        "network",
+        "webview2"
+      ],
+      "compatibility": {
+        "min_host_version": "0.3.14",
+        "platforms": [
+          "windows"
+        ],
+        "architectures": [
+          "x64"
+        ]
+      },
+      "package_format": "comfion-component-v1",
+      "sha256": "3837cd1612f796ba9b117bddabb45c825959d02ca8c78da01a7f1310ea0c8c04",
+      "size": 57788,
+      "download_url": "https://github.com/xjtxa/Comfion-Plugins/releases/download/comfion-components-0.3.14/Comfion-netease_cloudmusic-1.1.0.zip"
+    },
+    {
+      "id": "qq_onebot",
+      "name": "QQ 聊天",
+      "description": "通过本机 SnowLuma 的 OneBot 接口收发私聊和群聊，各群历史独立。安装不会登录或发送消息；需另行配置网关并绑定账号。",
+      "version": "0.2.0",
+      "api_version": 1,
+      "capability": "messaging",
+      "dependencies": [
+        "snowluma-onebot"
+      ],
+      "compatibility": {
+        "min_host_version": "0.3.14",
+        "platforms": [
+          "windows"
+        ],
+        "architectures": [
+          "x64"
+        ]
+      },
+      "package_format": "comfion-component-v1",
+      "sha256": "0b248c0af7eeb8264980711aade61985a597304b412517432e77f767d363a30d",
+      "size": 32230,
+      "download_url": "https://github.com/xjtxa/Comfion-Plugins/releases/download/comfion-components-0.3.14/Comfion-qq_onebot-0.2.0.zip"
+    },
+    {
+      "id": "exa_search",
+      "name": "Exa Search",
+      "description": "通过 Exa 官方 API 搜索网页，返回带来源的相关片段。",
+      "version": "1.1.0",
+      "api_version": 1,
+      "capability": "web_search_exa",
+      "dependencies": [
+        "network",
+        "exa-api-key"
+      ],
+      "compatibility": {
+        "min_host_version": "0.3.12",
+        "platforms": [
+          "windows"
+        ],
+        "architectures": [
+          "x64"
+        ]
+      },
+      "package_format": "comfion-search-v1",
+      "sha256": "fdcd49098f8d66ee264f5809baacb156a4408fd6ee90e2d238d84a3048d2b902",
+      "size": 9981,
+      "download_url": "https://github.com/xjtxa/Comfion-Plugins/releases/download/comfion-components-0.3.14/Comfion-Agent-exa_search.zip"
+    },
+    {
+      "id": "tavily_search",
+      "name": "Tavily Search",
+      "description": "使用 Tavily Search API 获取适合大模型引用的网页证据。",
+      "version": "1.1.0",
+      "api_version": 1,
+      "capability": "web_search_paid",
+      "dependencies": [
+        "network",
+        "tavily-api-key"
+      ],
+      "compatibility": {
+        "min_host_version": "0.3.13",
+        "platforms": [
+          "windows"
+        ],
+        "architectures": [
+          "x64"
+        ]
+      },
+      "package_format": "comfion-search-v1",
+      "sha256": "8f0f09c2a45b18933099a05589ec14a3ef0be51e44b6fc003b2afab69e02d029",
+      "size": 13766,
+      "download_url": "https://github.com/xjtxa/Comfion-Plugins/releases/download/comfion-components-0.3.14/Comfion-Agent-tavily_search.zip"
     }
   ]
 }
