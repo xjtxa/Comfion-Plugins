@@ -171,6 +171,30 @@
       "sha256": "05e926925157983c0394008030218ccb44716887d9c79195bb7c05c520d34e65",
       "size": 1086,
       "package_format": "comfion-agent-v1"
+    },
+    {
+      "id": "qq_onebot",
+      "name": "QQ 聊天",
+      "description": "通过本机 SnowLuma 的 OneBot 接口收发私聊和群聊，各群历史独立。安装不会登录或发送消息；需另行配置网关并绑定账号。",
+      "version": "0.1.1",
+      "api_version": 1,
+      "capability": "messaging",
+      "dependencies": [
+        "snowluma-onebot"
+      ],
+      "compatibility": {
+        "min_host_version": "0.3.9",
+        "platforms": [
+          "windows"
+        ],
+        "architectures": [
+          "x64"
+        ]
+      },
+      "package_format": "comfion-agent-v1",
+      "download_url": "https://github.com/xjtxa/Comfion-Plugins/releases/download/qq-onebot-0.1.1/Comfion-QQ-0.1.1.zip",
+      "sha256": "63ab1eb6d29d438db8ac5da7e31187987b92ae1bb14b899a806bfef40b6efdb6",
+      "size": 1739
     }
   ]
 }
