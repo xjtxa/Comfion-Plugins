@@ -365,8 +365,8 @@
     {
       "id": "qq_onebot",
       "name": "QQ 聊天",
-      "description": "通过本机 SnowLuma 的 OneBot 接口收发私聊和群聊，各群历史独立。安装不会登录或发送消息；需另行配置网关并绑定账号。",
-      "version": "0.2.0",
+      "description": "通过本机 SnowLuma 收发私聊和群聊。Comfion 0.3.15 起提供首次配置向导。安装不会登录或发送消息。",
+      "version": "0.2.1",
       "api_version": 1,
       "capability": "messaging",
       "dependencies": [
@@ -382,9 +382,9 @@
         ]
       },
       "package_format": "comfion-component-v1",
-      "sha256": "0b248c0af7eeb8264980711aade61985a597304b412517432e77f767d363a30d",
-      "size": 32230,
-      "download_url": "https://github.com/xjtxa/Comfion-Plugins/releases/download/comfion-components-0.3.14/Comfion-qq_onebot-0.2.0.zip"
+      "sha256": "90f838ba7d5a4a3e191c5d1d9176baaeed584938e806c8161058950843060e9f",
+      "size": 37688,
+      "download_url": "https://github.com/xjtxa/Comfion-Plugins/releases/download/comfion-components-0.3.15/Comfion-qq_onebot-0.2.1.zip"
     },
     {
       "id": "exa_search",
@@ -435,6 +435,30 @@
       "sha256": "8f0f09c2a45b18933099a05589ec14a3ef0be51e44b6fc003b2afab69e02d029",
       "size": 13766,
       "download_url": "https://github.com/xjtxa/Comfion-Plugins/releases/download/comfion-components-0.3.14/Comfion-Agent-tavily_search.zip"
+    },
+    {
+      "id": "blue_hour_room",
+      "name": "蓝调小屋",
+      "description": "从月栖小屋的转角落地窗俯看蓝调江景，或到床边看看靠在枕头上的泰迪熊。",
+      "version": "0.4.1",
+      "api_version": 1,
+      "capability": "room_preview",
+      "dependencies": [
+        "local-unity-player"
+      ],
+      "compatibility": {
+        "min_host_version": "0.3.14",
+        "platforms": [
+          "windows"
+        ],
+        "architectures": [
+          "x64"
+        ]
+      },
+      "package_format": "comfion-component-v1",
+      "sha256": "1e071a94458a9e5c1a9022a82c868c5ab836ca3ffa2e148771cb37661045f5b5",
+      "size": 383029118,
+      "download_url": "https://github.com/xjtxa/Comfion-Plugins/releases/download/comfion-components-0.3.15/Comfion-blue_hour_room-0.4.1.zip"
     }
   ]
 }
